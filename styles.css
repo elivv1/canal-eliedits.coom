@@ -624,10 +624,8 @@ em.accent { font-style: italic; }
   transition: background .4s var(--ease), border-color .4s var(--ease), box-shadow .4s var(--ease), transform .4s var(--ease);
 }
 .opt input { position: absolute; opacity: 0; pointer-events: none; }
-.opt small { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap; }
 .opt:hover { border-color: rgba(255, 106, 43, .5); }
 .opt:has(input:checked) { background: var(--orange); border-color: var(--orange); box-shadow: 0 8px 30px rgba(255, 106, 43, .3); }
-.opt:has(input:checked) small { color: #fff; }
 .opt:has(input:focus-visible) { outline: 2px solid #fff; outline-offset: 2px; }
 .form .btn { margin-top: 10px; }
 .form__note { text-align: center; color: var(--dim); font-size: 13px; margin-top: -14px; }
