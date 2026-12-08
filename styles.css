@@ -216,9 +216,11 @@ em.accent { font-style: italic; }
   transition: transform .6s var(--ease), background .4s, border-color .4s;
 }
 .play svg { width: 26px; height: 26px; margin-left: 3px; }
-.play--lg { width: 84px; height: 84px; }
-.play--lg svg { width: 32px; height: 32px; }
 .hero__video:hover .play, .work__item:hover .play { transform: scale(1.08); background: var(--orange); border-color: var(--orange); }
+/* Vídeo principal: solo el triángulo; el botón conserva 84px de zona clicable */
+.play--lg, .hero__video:hover .play--lg { width: 84px; height: 84px; border: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.play--lg svg { width: 44px; height: 44px; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .55)); transition: color .4s; }
+.hero__video:hover .play--lg { transform: scale(1.12); color: var(--orange); }
 
 .appicon {
   position: absolute;
